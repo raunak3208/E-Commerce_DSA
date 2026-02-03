@@ -1,0 +1,13 @@
+{
+  "name": "ecommerce-dsa-backend",
+  "version": "1.0.0",
+  "description": "C++ Backend for E-commerce DSA System",
+  "scripts": {
+    "build": "cd backend && make",
+    "start": "cd backend && make run",
+    "clean": "cd backend && make clean",
+    "install-deps": "cd backend && make install-deps"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
